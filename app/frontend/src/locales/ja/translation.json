@@ -1,6 +1,6 @@
 {
-    "pageTitle": "Azure OpenAI + AI Search",
-    "headerTitle": "Azure OpenAI + AI Search",
+    "pageTitle": "OSPO Bot",
+    "headerTitle": "OSPO Bot",
     "chat": "チャット",
     "login": "ログイン",
     "logout": "ログアウト",
@@ -34,14 +34,14 @@
     "developerSettings": "高度な設定",
 
     "chatEmptyStateTitle": "データを用いてチャットを行います",
-    "chatEmptyStateSubtitle": "ご自由にお問い合わせいただくか、もしくは下記のサンプルをお試しください",
+    "chatEmptyStateSubtitle": "",
     "defaultExamples": {
-        "1": "私が契約中の Northwind Health Plus の標準プランには何が含まれ、何が含まれないのですか？",
-        "2": "パフォーマンス・レビューで何を行いますか？",
-        "3": "プロダクトマネージャーの職務内容について教えてください。",
-        "placeholder": "新しい質問を入力してください (例：私の契約プランは年1回の眼科検診もカバーしていますか？)"
+        "1": "GitHubの非公開リポジトリに関係会社ではない協力会社のユーザを追加したい。どうすればいい？",
+        "2": "GitHub Enterprise（+ Copilot Businessオプション） の利用開始を検討しているのですが、その際の利用費はどちらの費目で請求いただくことになるのでしょうか？",
+        "3": "Copilot（Business）の利用を希望で申請いたしましたが、Freeプランのままとなっております。お手数ですが、Businessプランにご設定頂けないでしょうか?",
+        "placeholder": "質問を入力してください"
     },
-    "askTitle": "データを利用した問い合わせ",
+    "askTitle": "InnerSourceデータを利用した問い合わせ",
     "multimodalExamples": {
         "1": "金融市場における金利とGDPの影響を比較してください。",
         "2": "S&P 500指数の今後5年間のトレンドを予想してください、そして過去のS&P 500のパフォーマンスと比較してください。",
